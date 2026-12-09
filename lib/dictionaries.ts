@@ -161,6 +161,7 @@ const en = {
   footer: {
     copyright: "© 2026 HarnessLab7 · slashworkspace.com",
     language: "Language",
+    privacy: "Privacy",
   },
 };
 
@@ -327,6 +328,7 @@ const es: Dict = {
   footer: {
     copyright: "© 2026 HarnessLab7 · slashworkspace.com",
     language: "Idioma",
+    privacy: "Privacidad",
   },
 };
 
@@ -491,6 +493,7 @@ const pt: Dict = {
   footer: {
     copyright: "© 2026 HarnessLab7 · slashworkspace.com",
     language: "Idioma",
+    privacy: "Privacidade",
   },
 };
 

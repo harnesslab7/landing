@@ -1556,3 +1556,51 @@ a.btn-accent:hover {
     padding: 24px 20px 18px;
   }
 }
+
+/* Privacy policy: one light page, English in every locale */
+.legal {
+  padding: 48px 0 96px;
+}
+.legal-wrap {
+  max-width: 760px;
+}
+.legal .wm {
+  font-size: 28px;
+}
+.legal .wm .slash {
+  color: var(--green);
+}
+.legal-title {
+  margin-top: 48px;
+  font-size: clamp(36px, 5vw, 52px);
+  line-height: 1.06;
+  font-weight: 700;
+  letter-spacing: -0.052em;
+}
+.legal-date {
+  margin-top: 12px;
+  font-size: 15px;
+  color: var(--muted);
+}
+.legal section {
+  margin-top: 36px;
+}
+.legal h2 {
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+.legal p,
+.legal li {
+  margin-top: 12px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.legal ul {
+  padding-left: 20px;
+  list-style: disc;
+}
+.legal section a {
+  color: var(--green);
+  text-decoration: underline;
+}
