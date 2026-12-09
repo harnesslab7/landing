@@ -493,7 +493,10 @@ export default async function Page({
             <a href="mailto:lucas@slashworkspace.com" className="mail">
               lucas@slashworkspace.com
             </a>
-            <p className="copy">{t.footer.copyright}</p>
+            <p className="copy">
+              {t.footer.copyright} ·{" "}
+              <a href={`/${locale}/privacy`}>{t.footer.privacy}</a>
+            </p>
             <LanguageSwitcher current={locale} label={t.footer.language} />
           </div>
         </div>
